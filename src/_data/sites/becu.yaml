@@ -1,0 +1,9 @@
+description: |-
+  BECU requires 8–32 characters, with at least one uppercase letter, one lowercase letter, and either a number or one of these special characters: `!@#$%*/_:'?,.`
+
+  Spaces, the words `script` and `userid`, and these characters are forbidden: `~;<>"&[]{}()`
+
+  A slash is welcome, but naturally, parentheses are where BECU draws the line.
+images:
+  - becu.png
+name: BECU
