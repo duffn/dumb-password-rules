@@ -1,0 +1,16 @@
+description: |-
+  Healthfirst is a health insurance company in New York State.
+
+  Must Contain:
+  - At least 9 characters
+  - 1 upper case letter
+  - 1 lower case letter
+  - 1 number
+  - 1 special character
+  - Should NOT contain part of your username, first, or last name
+
+  Note that hyphens are not considered special characters.
+images:
+  - healthfirst.png
+name: Healthfirst
+url: https://healthfirst.org/
